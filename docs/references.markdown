@@ -28,6 +28,10 @@ _Comments in Response to European Commission Call for Evidence Survey on “Arti
 
 [The AI inflection point](https://www.adobe.com/acrobat/business/reports/sdk/ai-inflection-point.html){:target="adobe"} provides Adobe's recommendations for responsible AI in organizations (published December 2024).
 
+### AI Shared Responsibility
+
+Several organizations have published _AI shared responsibility models_ for safe and effective use of AI. Bill Stout's [AI Shared Responsibility](https://aisharedresponsibility.com/) website is a rich resource of information about all aspects of AI safety and responsibility.
+
 ### Alignment Forum
 
 The [Alignment Forum](https://www.alignmentforum.org/){:target="alignment-forum"} brings together researchers to discuss all facets of AI model and system alignment.
