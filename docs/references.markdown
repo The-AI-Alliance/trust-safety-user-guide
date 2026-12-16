@@ -30,7 +30,7 @@ _Comments in Response to European Commission Call for Evidence Survey on “Arti
 
 ### AI Shared Responsibility
 
-Several organizations have published _AI shared responsibility models_ for safe and effective use of AI. Bill Stout's [AI Shared Responsibility](https://aisharedresponsibility.com/) website is a rich resource of information about all aspects of AI safety and responsibility.
+Several organizations have published _AI shared responsibility models_ for safe and effective use of AI. Bill Stout's [AI Shared Responsibility](https://aisharedresponsibility.com/){:target="aisr"} website is a rich resource of information about all aspects of AI safety and responsibility.
 
 ### Alignment Forum
 

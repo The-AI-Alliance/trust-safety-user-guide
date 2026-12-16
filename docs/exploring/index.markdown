@@ -18,7 +18,7 @@ What is required for us to trust AI? There are many ways to understand and appro
 	
 Here are some additional sources of information that we won't cover in more detail here, although we may expand coverage of them at a later date. See also the [References]({{site.baseurl}}/references):
 
-* [AI Shared Responsibility](https://aisharedresponsibility.com/): Several organizations have published _AI shared responsibility models_ for safe and effective use of AI. Bill Stout's [AI Shared Responsibility](https://aisharedresponsibility.com/) website is a rich resource of information about all aspects of AI safety and responsibility.
+* [AI Shared Responsibility](https://aisharedresponsibility.com/){:target="aisr"}: Several organizations have published _AI shared responsibility models_ for safe and effective use of AI. Bill Stout's [AI Shared Responsibility](https://aisharedresponsibility.com/){:target="aisr"} website is a rich resource of information about all aspects of AI safety and responsibility.
 * [International AI Safety Report 2025](https://www.gov.uk/government/publications/international-ai-safety-report-2025){:target="iaisr-2025"}: A report on the state of advanced AI capabilities and risks – written by 100 AI experts including representatives nominated by 33 countries and intergovernmental organizations (January 29, 2025).
 * ACM Public Policy Products, _Comments in Response to European Commission Call for Evidence Survey on “Artificial Intelligence - Implementing Regulation Establishing a Scientific Panel of Independent Experts”_ [PDF](https://www.acm.org/binaries/content/assets/public-policy/acm-europetpc-consultation-2024---general-purpose-ai-code-of-practice.pdf){:target="acm-europe"}: published by the ACM Europe Technology Policy Committee (November 15, 2024).
 * [The AI inflection point](https://www.adobe.com/acrobat/business/reports/sdk/ai-inflection-point.html){:target="adobe"}: Adobe's recommendations for responsible AI in organizations (published December 2024).
@@ -28,4 +28,4 @@ See also the [References]({{site.baseurl}}/references).
 
 ---
 
-After reviewing the exploration here, consider our specific [recommendations]({{site.baseurl}}/safety-recommendations/safety-recommendations) for successful, safe use of AI.
+After reviewing the exploration here, consider our specific [recommendations]({{site.baseurl}}/safety-recommendations/safety-recommendations){:target="safety-recommendations"} for successful, safe use of AI.
